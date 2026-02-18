@@ -1,0 +1,33 @@
+.tablestyle {
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+}
+.tablestyle td{
+padding:0.5rem 0.25rem !important;
+}
+.sidebarfixed {
+  position: sticky;
+  top: 0; /* ya jitna distance chahiye viewport se */
+  /* z-index agar chahiye to add karein */
+  z-index: 10;
+}
+.previlagess{
+  position: relative;
+  left: 10%;
+}
+.presss{
+   position: relative;
+  left: 5%;
+}
+.contentArea{
+overflow: hidden;
+}
+.sefies body img{
+  width: 100px;
+}
+.contentArea{
+  overflow: hidden!important;
+}
+.approve{
+  color: black;
+}

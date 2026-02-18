@@ -1,0 +1,11 @@
+version: '3'
+services:
+  reactapp:
+    build: .
+    ports:
+      - "3000:3000"   # Host:Container
+    volumes:
+      - .:/usr/src/app         # Code changes live update
+      - /usr/src/app/node_modules  # Avoid node_modules conflict
+    stdin_open: true
+    tty: true
