@@ -1,17 +1,29 @@
+// Layout shell
 .pageWrapper {
   min-height: 100vh;
+  background: radial-gradient(circle at top, lighten($primary, 35%) 0, $body-bg 45%);
+  align-items: stretch;
 }
 .contentArea {
   flex-grow: 1;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .wrapper {
+    flex: 1;
+    overflow: auto;
+  }
 }
 .wrapper {
-  max-width: 1300px;
+  max-width: 1320px;
   margin: 0 auto;
 }
 .card {
-  box-shadow: $card-box-shadow;
-  margin-bottom: 30px;
+  box-shadow: 0 14px 30px rgba($black, 0.04);
+  margin-bottom: 24px;
+  border-radius: 0.75rem;
+  border: 1px solid rgba($black, 0.03);
 }
 
 .circle-box {
@@ -31,9 +43,65 @@
   margin: 3px;
 }
 
+// Tables
+.table {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: $white;
+
+  thead.table-dark {
+    background: linear-gradient(90deg, $primary 0%, $info 100%);
+    th {
+      border-color: transparent;
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+  }
+
+  tbody tr {
+    transition: background-color 0.12s ease, transform 0.08s ease;
+
+    &:nth-child(even) {
+      background-color: $gray-100;
+    }
+
+    &:hover {
+      background-color: lighten($primary, 44%);
+      transform: translateY(-1px);
+    }
+  }
+
+  td,
+  th {
+    vertical-align: middle;
+  }
+}
+
 .table>:not(:first-child) {
-  border-top: 2px solid;
+  border-top: 1px solid $gray-300;
 }
 .table-borderless>:not(:first-child) {
   border-top-width: 0;
+}
+
+// Range slider – white track and thumb
+.form-range {
+  &::-webkit-slider-runnable-track {
+    background: $white;
+    border: 1px solid $gray-300;
+  }
+  &::-webkit-slider-thumb {
+    background: $white;
+    border: 1px solid $gray-400;
+  }
+  &::-moz-range-track {
+    background: $white;
+    border: 1px solid $gray-300;
+  }
+  &::-moz-range-thumb {
+    background: $white;
+    border: 1px solid $gray-400;
+  }
 }

@@ -109,8 +109,12 @@ LOAN_OUTSTANDING: `${baseUrl}/emi/loan-outstanding`,
 
     DISBURSAL_OUTSTANDING_REPORTING: `${baseUrl}/reporting/disbursal-with-outstanding`,
 
-
-
+   // Wallet
+   WALLET_LIST: `${baseUrl}/wallet/list`,
+   WALLET_BALANCE_ADD: `${baseUrl}/wallet/add-balance`,
+   WALLET_SEND_OTP: `${baseUrl}/wallet/send-otp`,
+   WALLET_VERIFY_OTP: `${baseUrl}/wallet/verify-otp`,
+   WALLET_LAST_TRANSACTIONS: `${baseUrl}/wallet/last-transactions`,
 
 
 

@@ -1,22 +1,25 @@
 /*******************/
-// Theme Fonts
+// Theme Fonts (Kosam Fintech)
 /********************/
-@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap");
-$font-family-sans-serif: "Nunito", sans-serif;
+$font-family-sans-serif: "Segoe UI", system-ui, -apple-system, sans-serif;
 /*******************/
-// Theme Colors
+// Theme Colors (Kosam Fintech design system)
 /********************/
-$primary: #2962ff;
-$info: #3699ff;
+// Primary blue: #1E5A96 rgb(30, 90, 150)
+// Primary gold: #D4A017 rgb(212, 160, 23)
+$primary: #1E5A96;
+$color-gold: #D4A017;
+$info: #2f6fb3;
+$warning: $color-gold;
 $danger: #f64e60;
 $success: #0bb7af;
-$warning: #ee9d01;
-$dark: #343a40;
-$light: #eaf2fb;
-$secondary: #35363b;
+$dark: #111418;
+$light: #f2f2f2; // --color-bg
+$secondary: #1a1a1a; // --color-text
 
 $theme-colors: (
   "primary": $primary,
+  "gold": $color-gold,
   "secondary": $secondary,
   "success": $success,
   "info": $info,
@@ -51,8 +54,8 @@ $min-contrast-ratio: 2;
 /*******************/
 // Theme body bg & text color
 /********************/
-$body-bg: $gray-200 !default;
-$body-color: $gray-900 !default;
+$body-bg: $light !default;
+$body-color: $secondary !default;
 
 /*******************/
 // Theme common variable

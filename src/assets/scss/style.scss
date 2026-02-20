@@ -1,6 +1,15 @@
 @import "variables";
 
+// Kosam Fintech brand colors (CSS custom properties)
+:root {
+  --color-blue: #1E5A96;
+  --color-blue-rgb: 30, 90, 150;
+  --color-gold: #D4A017;
+  --color-gold-rgb: 212, 160, 23;
+}
+
 @import "~bootstrap/scss/bootstrap";
 @import "~bootstrap-icons/font/bootstrap-icons.scss";
 @import "./layout/sidebar";
 @import "./layout/container";
+@import "./layout/header";

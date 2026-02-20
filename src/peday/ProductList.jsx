@@ -110,11 +110,9 @@ const ProductList = () => {
     <div className="container">
       <div className="d-flex justify-content-between align-items-center mb-4">
         <h3>Product List</h3>
-        {privilegeList.addProductView && (
-          <button className="btn btn-primary" onClick={() => navigate('/addProduct')}>
-            Add Product
-          </button>
-        )}
+        <button className="btn btn-primary" onClick={() => navigate('/AddProduct')}>
+          <i className="bi bi-plus-square me-2"></i>Add Product
+        </button>
       </div>
 
       <div className="table-responsive">

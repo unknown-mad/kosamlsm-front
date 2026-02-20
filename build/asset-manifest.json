@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "./static/css/main.4c3b7aaf.css",
+    "main.js": "./static/js/main.7d1d4b37.js",
+    "static/js/488.6a6cb2a3.chunk.js": "./static/js/488.6a6cb2a3.chunk.js",
+    "static/media/kosam-logo.png": "./static/media/kosam-logo.cb0d4bd06587cd9af7c6.png",
+    "static/media/bootstrap-icons.woff?": "./static/media/bootstrap-icons.4753c5ba57962b4d7bf8.woff",
+    "static/media/bootstrap-icons.woff2?": "./static/media/bootstrap-icons.6d63d0501e5ed7b79dab.woff2",
+    "static/media/goverment1.jpg": "./static/media/goverment1.3988ea65b837f656f48f.jpg",
+    "static/media/user5.jpg": "./static/media/user5.847ea5a9e28e437d4624.jpg",
+    "static/media/user1.jpg": "./static/media/user1.f3714f3391c9a5903799.jpg",
+    "static/media/user3.jpg": "./static/media/user3.a57a5165b2d1891852db.jpg",
+    "static/media/user4.jpg": "./static/media/user4.6ac95ef9bc0c027733ea.jpg",
+    "index.html": "./index.html",
+    "main.4c3b7aaf.css.map": "./static/css/main.4c3b7aaf.css.map",
+    "main.7d1d4b37.js.map": "./static/js/main.7d1d4b37.js.map",
+    "488.6a6cb2a3.chunk.js.map": "./static/js/488.6a6cb2a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c3b7aaf.css",
+    "static/js/main.7d1d4b37.js"
+  ]
+}

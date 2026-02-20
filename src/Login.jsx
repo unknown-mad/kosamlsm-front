@@ -133,6 +133,8 @@ import { URL } from "./api";
 import { useNavigate } from "react-router-dom";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import kosamLogo from "./assets/images/logos/kosam-logo.png";
+import Header from "./layouts/Header";
 
 const Login = () => {
   const navigate = useNavigate();
@@ -179,31 +181,24 @@ const Login = () => {
   return (
     <div
       style={{
-        height: "100vh",
+        minHeight: "100vh",
         background: "#f5f7fa",
         display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
+        flexDirection: "column",
         fontFamily: "Arial, sans-serif",
-        position: "relative",
       }}
     >
-      {/* Blue top strip */}
+      <Header />
       <div
         style={{
-          position: "absolute",
-          top: 0,
-          left: 0,
-          width: "100%",
-          height: "120px", // ~2 inch strip
-          background: "#3498db",
-          boxShadow: "0px 4px 8px rgba(0,0,0,0.2)", // subtle shadow
-          zIndex: 1,
+          flex: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
         }}
-      ></div>
-
-      {/* Login form */}
-      <form
+      >
+        {/* Login form */}
+        <form
         onSubmit={handleSubmit}
         style={{
           backgroundColor: "#fff",
@@ -213,20 +208,51 @@ const Login = () => {
           width: "380px",
           display: "flex",
           flexDirection: "column",
-          zIndex: 2,
         }}
       >
-        <h2
+        <div
           style={{
-            textAlign: "center",
-            color: "#2c3e50",
-            marginBottom: "25px",
-            fontSize: "22px",
-            fontWeight: "600",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            marginBottom: "24px",
           }}
         >
-          Login to PeDayLMS
-        </h2>
+          <img
+            src={kosamLogo}
+            alt="Kosam Fintech"
+            style={{ height: 56, marginBottom: 8 }}
+          />
+          <h2
+            style={{
+              textAlign: "center",
+              color: "#ffffff",
+              fontSize: "20px",
+              fontWeight: "700",
+              margin: 0,
+              letterSpacing: "0.04em",
+              textTransform: "uppercase",
+            }}
+          >
+            KOSAM{" "}
+            <span
+              style={{
+                color: "#d4a017",
+              }}
+            >
+              FINTECH
+            </span>
+          </h2>
+          <span
+            style={{
+              marginTop: 4,
+              fontSize: 13,
+              color: "#2c3e50",
+            }}
+          >
+            Login to your dashboard
+          </span>
+        </div>
 
         <input
           type="text"
@@ -303,7 +329,7 @@ const Login = () => {
             textAlign: "right",
             marginBottom: "20px",
             fontSize: "14px",
-            color: "#3498db",
+            color: "#024c8c",
             cursor: "pointer",
           }}
         >
@@ -314,7 +340,7 @@ const Login = () => {
           type="submit"
           style={{
             padding: "14px",
-            background: "#3498db",
+            background: "#024c8c",
             color: "white",
             border: "none",
             borderRadius: "8px",
@@ -323,14 +349,15 @@ const Login = () => {
             cursor: "pointer",
             transition: "0.3s",
           }}
-          onMouseOver={(e) => (e.target.style.background = "#2980b9")}
-          onMouseOut={(e) => (e.target.style.background = "#3498db")}
+          onMouseOver={(e) => (e.target.style.background = "#013864")}
+          onMouseOut={(e) => (e.target.style.background = "#024c8c")}
         >
           Login
         </button>
 
         <ToastContainer />
       </form>
+      </div>
 
       {/* Forgot Password Popup */}
       {showPopup && (
@@ -368,7 +395,7 @@ const Login = () => {
               onClick={() => setShowPopup(false)}
               style={{
                 padding: "10px 20px",
-                background: "#3498db",
+                background: "#024c8c",
                 color: "white",
                 border: "none",
                 borderRadius: "6px",

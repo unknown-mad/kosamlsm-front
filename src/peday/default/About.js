@@ -91,7 +91,7 @@ const About = () => {
         <Card>
           <CardTitle tag="h6" className="border-bottom p-3 mb-0">
             <i className="bi bi-bell me-2"> </i>
-            About peday React
+            About Kosam Fintech Dashboard
           </CardTitle>
 
 
@@ -101,27 +101,17 @@ const About = () => {
             <Col lg="8">
               <div className="mt-5">
                 <ComponentCard
-                  title="peday React Admin Pro Version"
+                  title="Kosam Fintech Platform"
                   subtitle={
                     <h5>
-                      5 premium and highly customizable demo variations included in the package, with React
-                      Router 6, Redux Toolkit, Axios nd much more...
+                      Internal dashboard for managing lending, collections, underwriting, and reporting for Kosam Fintech.
                     </h5>
                   }
                 >
-                  {/* <Image src='https://www.wrappixel.com/wp-content/uploads/edd/2020/04/peday-react-admin-template-y.jpg' alt='pro version image' className='mt-2'/> */}
-                  {/* <img src='https://www.wrappixel.com/wp-content/uploads/edd/2020/04/peday-react-admin-template-y.jpg' alt='pro version image' className='mt-2' /> */}
-
-                  <img src={`https://www.wrappixel.com/wp-content/uploads/edd/2020/04/peday-react-admin-template-y.jpg`} alt="pro version" className="w-100"/>
-
                   <div className="mt-3">
-                    <Button
-                      color="primary"
-                      href="https://www.wrappixel.com/templates/peday-react-redux-admin/?ref=33"
-                      target="_blank"
-                    >
-                      Check Pro Version
-                    </Button>
+                    <CardSubtitle className="text-muted">
+                      This panel is built on React and Bootstrap, tailored specifically for Kosam Fintech&apos;s operations.
+                    </CardSubtitle>
                   </div>
                 </ComponentCard>
               </div>

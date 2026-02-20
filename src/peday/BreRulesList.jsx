@@ -80,7 +80,7 @@ const BreRulesList = () => {
         ← Back
       </button>
 
-      <h4 className="mb-3">Peday BRE Rules</h4>
+      <h4 className="mb-3">Kosam Fintech BRE Rules</h4>
 
       {loading ? (
         <p>Loading...</p>

@@ -17,16 +17,11 @@
 
 import React from "react";
 import { Navigate } from "react-router-dom";
-import getPrivilegeList from "./peday/PrivilegeList";
 
-export default function ProtectedRoute({ children, privilegeKey }) {
+// Simple auth guard: only checks that user is logged in.
+// All pages are visible once authenticated.
+export default function ProtectedRoute({ children }) {
   const token = localStorage.getItem("authToken");
   if (!token) return <Navigate to="/login" replace />;
-
-  if (privilegeKey) {
-    const privilege = getPrivilegeList() || {};
-    if (!privilege[privilegeKey]) return <Navigate to="/blocked" replace />;
-  }
-
-  return children;
+  return children;
 }

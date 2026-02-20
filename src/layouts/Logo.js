@@ -1,10 +1,14 @@
-import { ReactComponent as LogoDark } from "../assets/images/logos/pedaylogo.svg";
 import { Link } from "react-router-dom";
+import kosamLogo from "../assets/images/logos/kosam-logo.png";
 
 const Logo = () => {
   return (
     <Link to="/">
-      <LogoDark />
+      <img
+        src={kosamLogo}
+        alt="Kosam Fintech"
+        style={{ height: 40 }}
+      />
     </Link>
   );
 };

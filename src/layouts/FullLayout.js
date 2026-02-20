@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import Header from "./Header";
+import Footer from "./Footer";
 import { Container } from "reactstrap";
 
 const FullLayout = () => {
@@ -20,6 +21,8 @@ const FullLayout = () => {
           <Container className="p-4 wrapper" fluid>
             <Outlet />
           </Container>
+          {/********footer**********/}
+          <Footer />
         </div>
       </div>
     </main>

@@ -1,10 +1,81 @@
+// Sidebar shell – white background
 .sidebarArea {
   flex-shrink: 0;
   width: $sidebarWidth;
-  background-color: $sidebarColor;
-  .sidenav-bg:hover {
-    background-color: $gray-100;
+  background: $white;
+  color: $secondary;
+  border-right: 1px solid $gray-300;
+  display: flex;
+  flex-direction: column;
+
+  .sidebarfixed {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebarNav {
+    margin-top: 1.5rem;
+  }
+
+  .sidebar-header {
+    height: 76px;
+    min-height: 76px;
+    padding: 1rem;
+    background-color: $primary;
+    color: $white;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .sidebar-brand-text {
+    font-weight: 700;
+    font-size: 1.375rem;
+    letter-spacing: 0.04em;
+    color: $white;
+  }
+
+  .sidebar-brand-accent {
+    color: $warning;
+  }
+
+  .sidenav-bg {
     border-radius: $border-radius;
+    margin-bottom: 0.25rem;
+  }
+
+  .sidebarNav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: $secondary;
+    border-radius: $border-radius;
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+
+    i {
+      font-size: 1.05rem;
+    }
+
+    &:hover {
+      background-color: $gray-100;
+      color: $primary;
+      transform: translateX(2px);
+    }
+  }
+
+  .sidebarNav .nav-link.text-primary {
+    background-color: lighten($primary, 44%);
+    color: $primary !important;
+    font-weight: 600;
+  }
+
+  .sidebarNav .sidebarNav {
+    border-left: 2px solid $gray-300;
+    margin-left: 1rem;
   }
 }
 

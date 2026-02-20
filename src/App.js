@@ -50,6 +50,8 @@ import BreRulesAgentList from "./peday/BreRulesAgentList.jsx";
 import StepStatus from "layouts/loader/StepStatus.jsx";
 import BreButton from "./layouts/loader/BreButton.jsx";
 import EmiCalculator from "./peday/EmiCalculator.jsx";
+import EditProfile from "./peday/EditProfile.jsx";
+import Wallet from "./peday/Wallet.jsx";
 
 // redirect component that runs at render time
 const HomeGate = () => {
@@ -73,6 +75,14 @@ export default function App() {
             element={
               <ProtectedRoute>
                 <Dashboard />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="EditProfile"
+            element={
+              <ProtectedRoute>
+                <EditProfile />
               </ProtectedRoute>
             }
           />
@@ -335,6 +345,14 @@ export default function App() {
             element={
               <ProtectedRoute privilegeKey="breButtonView">
                 <BreButton />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="Wallet"
+            element={
+              <ProtectedRoute privilegeKey="walletTabView">
+                <Wallet />
               </ProtectedRoute>
             }
           />
